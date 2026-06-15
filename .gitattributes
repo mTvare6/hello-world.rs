@@ -1,0 +1,2 @@
+# Tell GitHub we're using a blazingly fast language 🚀
+*.rs linguist-language=Rust
