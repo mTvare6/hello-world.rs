@@ -1,3 +1,5 @@
+hello world 
+
 # 🚀 hello-world.rs 🚀
 
 🚀 Memory safe, blazing fast, minimal and configurable hello world project written in the rust(🚀) programming language 🚀
